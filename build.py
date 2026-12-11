@@ -33,6 +33,7 @@ T = {
         "nav": [("plus", "Plus"), ("index#grown-ups", "For grown-ups"), ("support", "Help")],
         "foot": [("privacy", "Privacy"), ("terms", "Terms"), ("delete-account", "Delete your account"), ("support", "Help and contact")],
         "tagline": "Made with care for kids and the grown-ups who love them.",
+        "rights": "© 2026 Lawnoo. All rights reserved.",
         "logo": '<span><span>Law</span><span class="n">n</span><span class="o1">o</span><span class="o2">o</span></span>',
         "home": "Lawnoo home",
         "app_store": ("Download on the", "App Store"), "play": ("Get it on", "Google Play"),
@@ -44,6 +45,7 @@ T = {
         "nav": [("plus", "بلس"), ("index#grown-ups", "للكبار"), ("support", "المساعدة")],
         "foot": [("privacy", "الخصوصية"), ("terms", "الشروط"), ("delete-account", "حذف حسابك"), ("support", "المساعدة والتواصل")],
         "tagline": "صُنع بعناية للأطفال وللكبار الذين يحبونهم.",
+        "rights": "© 2026 لونو. جميع الحقوق محفوظة.",
         "logo": "لونو",
         "home": "لونو، الصفحة الرئيسية",
         "app_store": ("حمّله من", "App Store"), "play": ("احصل عليه من", "Google Play"),
@@ -125,7 +127,7 @@ def page(lang, name, meta, head, body):
 </main>
 <footer class="foot">
 <div class="wrap">
-<div><a class="logo" href="{url(lang, 'index')}">{t['logo']}</a><p>{t['tagline']}</p></div>
+<div><a class="logo" href="{url(lang, 'index')}">{t['logo']}</a><p>{t['tagline']}</p><p class="rights">{t['rights']}</p></div>
 <nav aria-label="Footer">{foot}<a href="{other}" lang="{t['other']}">{t['other_name']}</a></nav>
 </div>
 </footer>

@@ -208,6 +208,7 @@ p{margin:0}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;padding-block:28px 34px}
 .foot .logo{font-size:28px}
 .foot p{margin-top:6px;font-size:15px;font-weight:700;color:var(--brown)}
+.foot .rights{margin-top:10px;font-size:14px}
 .foot nav{display:grid;grid-template-columns:repeat(2,minmax(0,auto));gap:6px 24px;font-size:17px;font-weight:800;align-content:start}
 @media (min-width:860px){.foot nav{display:flex;flex-wrap:wrap}}
 
