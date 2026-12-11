@@ -1,0 +1,52 @@
+<!--{"title":"Delete your Lawnoo account","description":"How to delete your Lawnoo account in the app or from this page, what is deleted, what stays, and the 90 day hold.","theme":""}-->
+<div class="page-head">
+<div><h1>Delete your Lawnoo account</h1><p class="lead">You can delete your account any time, right in the app. Lawnoo works without an account, so play goes on.</p></div>
+<img class="mascot" src="/assets/img/cub.svg" alt="">
+</div>
+<!-- body -->
+<div class="wrap">
+<div class="two section">
+<section aria-labelledby="inapp">
+<h2 id="inapp" style="font-size:30px">In the app</h2>
+<ol class="steps">
+<li><span>Open <b>Grown-ups</b> and enter your PIN</span></li>
+<li><span>Tap <b>Backup</b>, then <b>Account</b></span></li>
+<li><span>Tap <b>Delete account</b> and confirm</span></li>
+</ol>
+</section>
+<section aria-labelledby="next">
+<h2 id="next" style="font-size:30px">What happens next</h2>
+<ol class="timeline">
+<li><div class="dot"><span class="bg-honey"></span></div><div class="t"><div class="k" style="color:#8A5A00">TODAY</div><p>Your account is paused. Nobody can sign in to it on other devices.</p></div></li>
+<li><div class="dot"><span class="bg-mint"></span></div><div class="t"><div class="k" style="color:var(--mint-ink)">ANY TIME IN 90 DAYS</div><p>Changed your mind? Just sign in and everything comes back.</p></div></li>
+<li><div class="dot"><span class="bg-berry"></span></div><div class="t"><div class="k" style="color:#B3203A">AFTER 90 DAYS</div><p>It is deleted for good. This can't be undone.</p></div></li>
+</ol>
+</section>
+</div>
+
+<div class="two section">
+<div class="box"><h3>What is deleted</h3><ul><li>Your email, password and family name</li><li>Sign in with Apple or Google links</li><li>Backups saved to your account</li><li>The link between your account and Plus</li></ul></div>
+<div class="box mint"><h3>What stays</h3><ul><li>Kids and drawings on your device</li><li>Your own iCloud or Google backup</li><li>Anonymous usage counts, which were never linked to you</li></ul></div>
+<div class="box dash"><h3>Paying for Plus?</h3><p style="margin-top:4px;font-weight:600">Deleting the account does not stop the subscription. Cancel it in your App Store or Google Play settings.</p></div>
+</div>
+
+<section class="section" aria-labelledby="noapp">
+<div class="box dark" style="max-width:640px">
+<h2 id="noapp" style="font-size:28px">No longer have the app?</h2>
+<p style="margin-top:6px;font-weight:600">Send us the email on the account. We check each request by hand, then delete the account. Want it gone right away? Say so and we skip the 90 days.</p>
+<form class="form" data-kind="delete_account" data-lang="en" novalidate
+ data-ok="Got it! We sent a receipt to your email. We'll write again when the account is deleted."
+ data-err="That did not go through. Please email us at <a href='mailto:support@lawnoo.com?subject=Delete%20my%20Lawnoo%20account'>support@lawnoo.com</a> instead."
+ data-bad-email="That email doesn't look right."
+ data-busy="Too many tries. Wait a few minutes.">
+<label for="del-email">Email on the account</label>
+<input id="del-email" name="email" type="email" autocomplete="email" required maxlength="320" placeholder="parent@example.com">
+<label for="del-msg">Anything to add? <span class="hint">(optional)</span></label>
+<textarea id="del-msg" name="message" maxlength="4000" placeholder="Please delete it right away"></textarea>
+<div class="hp" aria-hidden="true"><label for="del-web">Leave this empty</label><input id="del-web" name="website" tabindex="-1" autocomplete="off"></div>
+<button class="btn honey" type="submit">Send delete request</button>
+<div class="form-msg" role="status" aria-live="polite"></div>
+</form>
+</div>
+</section>
+</div>

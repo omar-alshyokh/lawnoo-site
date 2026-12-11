@@ -1,0 +1,6 @@
+/delete /delete-account 301
+/delete-account.html /delete-account 301
+/contact /support 301
+/help /support 301
+/ar/delete /ar/delete-account 301
+/ar/contact /ar/support 301

@@ -1,0 +1,52 @@
+<!--{"title":"حذف حسابك في لونو","description":"كيف تحذف حسابك في لونو من التطبيق أو من هذه الصفحة، وما الذي يُحذف وما الذي يبقى، ومهلة 90 يومًا.","theme":""}-->
+<div class="page-head">
+<div><h1>حذف حسابك في لونو</h1><p class="lead">يمكنك حذف حسابك في أي وقت من التطبيق نفسه. لونو يعمل دون حساب، فاللعب يستمر.</p></div>
+<img class="mascot" src="/assets/img/cub.svg" alt="">
+</div>
+<!-- body -->
+<div class="wrap">
+<div class="two section">
+<section aria-labelledby="inapp">
+<h2 id="inapp" style="font-size:30px">من التطبيق</h2>
+<ol class="steps">
+<li><span>افتح <b>الكبار</b> وأدخل رمزك السري</span></li>
+<li><span>اضغط <b>النسخ</b>، ثم <b>الحساب</b></span></li>
+<li><span>اضغط <b>حذف الحساب</b> وأكّد</span></li>
+</ol>
+</section>
+<section aria-labelledby="next">
+<h2 id="next" style="font-size:30px">ماذا يحدث بعد ذلك</h2>
+<ol class="timeline">
+<li><div class="dot"><span class="bg-honey"></span></div><div class="t"><div class="k" style="color:#8A5A00">اليوم</div><p>يُوقف حسابك، ولا يمكن لأحد تسجيل الدخول إليه من أجهزة أخرى.</p></div></li>
+<li><div class="dot"><span class="bg-mint"></span></div><div class="t"><div class="k" style="color:var(--mint-ink)">في أي وقت خلال 90 يومًا</div><p>غيّرت رأيك؟ سجّل الدخول فقط ويعود كل شيء.</p></div></li>
+<li><div class="dot"><span class="bg-berry"></span></div><div class="t"><div class="k" style="color:#B3203A">بعد 90 يومًا</div><p>يُحذف نهائيًا، ولا يمكن التراجع عن ذلك.</p></div></li>
+</ol>
+</section>
+</div>
+
+<div class="two section">
+<div class="box"><h3>ما الذي يُحذف</h3><ul><li>بريدك وكلمة المرور واسم العائلة</li><li>روابط تسجيل الدخول عبر Apple أو Google</li><li>النسخ المحفوظة في حسابك</li><li>الرابط بين حسابك وبلس</li></ul></div>
+<div class="box mint"><h3>ما الذي يبقى</h3><ul><li>الأطفال والرسومات على جهازك</li><li>نسختك الخاصة في iCloud أو Google</li><li>أعداد الاستخدام مجهولة الهوية، التي لم ترتبط بك أبدًا</li></ul></div>
+<div class="box dash"><h3>تدفع اشتراك بلس؟</h3><p style="margin-top:4px;font-weight:600">حذف الحساب لا يوقف الاشتراك. ألغِه من إعدادات App Store أو Google Play.</p></div>
+</div>
+
+<section class="section" aria-labelledby="noapp">
+<div class="box dark" style="max-width:640px">
+<h2 id="noapp" style="font-size:28px">لم يعد التطبيق لديك؟</h2>
+<p style="margin-top:6px;font-weight:600">أرسل لنا البريد المسجّل في الحساب. نراجع كل طلب بأنفسنا ثم نحذف الحساب. تريد حذفه فورًا؟ أخبرنا ونتخطى مهلة 90 يومًا.</p>
+<form class="form" data-kind="delete_account" data-lang="ar" novalidate
+ data-ok="وصلنا طلبك! أرسلنا إيصالًا إلى بريدك، وسنراسلك مجددًا عند حذف الحساب."
+ data-err="لم يصل الطلب. راسلنا على <a href='mailto:support@lawnoo.com?subject=Delete%20my%20Lawnoo%20account'>support@lawnoo.com</a> بدلًا من ذلك."
+ data-bad-email="هذا البريد لا يبدو صحيحًا."
+ data-busy="محاولات كثيرة. انتظر بضع دقائق.">
+<label for="del-email">البريد المسجّل في الحساب</label>
+<input id="del-email" name="email" type="email" dir="ltr" autocomplete="email" required maxlength="320" placeholder="parent@example.com">
+<label for="del-msg">تريد إضافة شيء؟ <span class="hint">(اختياري)</span></label>
+<textarea id="del-msg" name="message" maxlength="4000" placeholder="احذفوه فورًا من فضلكم"></textarea>
+<div class="hp" aria-hidden="true"><label for="del-web">اترك هذا فارغًا</label><input id="del-web" name="website" tabindex="-1" autocomplete="off"></div>
+<button class="btn honey" type="submit">أرسل طلب الحذف</button>
+<div class="form-msg" role="status" aria-live="polite"></div>
+</form>
+</div>
+</section>
+</div>
